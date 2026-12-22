@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Erin 👋
 
-<!--
-**erinerinchan/erinerinchan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+University library (research systems) by day, self-taught JS/Python builder by night.
+I build machine learning tools for healthcare problems.
 
-Here are some ideas to get you started:
+## 🔬 Featured projects
+| Project | What it does | Tools |
+|---|---|---|
+| [PPPD Clinical Decision Support](link) | Predicts treatment outcomes for PPPD patients | Python, scikit-learn |
+| [VocalPath](link) | Screens for voice problems using sound analysis | Python, Streamlit |
+| [Diabetes Readmission Prediction](link) | Predicts which patients may return to hospital | Python, Jupyter |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tools I use
+Python · JavaScript · Next.js · scikit-learn · Streamlit
+
+## 📫 Find me
+[Portfolio](https://portfolio-nextjs-kappa-five.vercel.app/) · [LinkedIn](https://linkedin.com/in/erinchanhk)
